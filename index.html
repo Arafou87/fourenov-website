@@ -1,0 +1,34 @@
+<!doctype html><html lang="fr"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>FouRenov — Rénovation intérieure à Paris</title><meta name="description" content="FouRenov, rénovation intérieure, peinture, parquet, électricité et plomberie à Paris et en Île-de-France. Devis gratuit.">
+<style>
+*{box-sizing:border-box}body{margin:0;font-family:Inter,system-ui,Arial,sans-serif;color:#16233a;background:#f6f8fb}
+nav{position:sticky;top:0;background:rgba(255,255,255,.92);backdrop-filter:blur(10px);padding:14px 6vw;display:flex;justify-content:space-between;align-items:center;border-bottom:1px solid #e3e9f2;z-index:5}
+.logo{font-size:28px;font-weight:900;color:#1a365d}.logo span{color:#e28732}nav a{color:#1a365d;text-decoration:none;font-weight:700;margin-left:18px}
+.hero{padding:72px 6vw;background:linear-gradient(135deg,#102a4c,#1a5a9e 55%,#e28732);color:white}
+.hero h1{font-size:clamp(38px,6vw,68px);line-height:1.05;margin:0 0 18px;max-width:850px}.hero p{font-size:20px;max-width:720px;line-height:1.6}
+.btn{display:inline-block;padding:15px 24px;border-radius:999px;background:#e28732;color:white;text-decoration:none;font-weight:800;transition:.2s}.btn:hover{transform:translateY(-2px)}.btn:active{transform:scale(.97)}.btn.ghost{background:white;color:#1a365d;margin-left:10px}
+section{padding:64px 6vw}.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:20px}
+.card{background:white;border:1px solid #e3e9f2;border-radius:22px;padding:26px;transition:.2s}.card:hover{transform:translateY(-3px);border-color:#e28732}
+h2{font-size:38px;color:#1a365d}.tag{color:#e28732;font-weight:900;letter-spacing:.12em;text-transform:uppercase}
+.cta{background:#102a4c;color:white;border-radius:28px;padding:42px}.cta h2{color:white}
+footer{padding:34px 6vw;background:#0b1c33;color:#cbd7e6}.reveal{opacity:0;transform:translateY(14px);transition:.65s}.reveal.on{opacity:1;transform:none}
+@media(max-width:700px){nav a{display:none}.hero{padding:52px 22px}section{padding:44px 22px}.btn{display:block;text-align:center;margin:12px 0}.btn.ghost{margin-left:0}}
+</style></head><body>
+<nav><div class="logo">Fou<span>Renov</span></div><div><a href="#services">Services</a><a href="#process">Méthode</a><a href="#contact">Contact</a></div></nav>
+<header class="hero"><p class="tag">Paris · Île-de-France</p><h1>Un œil qui voit la beauté, une main qui la construit.</h1><p>Rénovation intérieure, peinture, parquet, électricité et plomberie. Un interlocuteur unique, un devis clair et des finitions soignées.</p><a class="btn" href="#contact">Demander un devis gratuit</a><a class="btn ghost" href="#services">Voir les services</a></header>
+<section id="services"><p class="tag">Nos expertises</p><h2>Des solutions complètes pour votre intérieur</h2><div class="grid">
+<div class="card reveal"><h3>Rénovation complète</h3><p>Appartements et pièces de vie, du diagnostic aux finitions.</p></div>
+<div class="card reveal"><h3>Peinture</h3><p>Murs, plafonds, boiseries et préparation soignée des supports.</p></div>
+<div class="card reveal"><h3>Parquet et sols</h3><p>Parquet, stratifié, PVC et plinthes, pose propre et durable.</p></div>
+<div class="card reveal"><h3>Électricité</h3><p>Éclairage, prises, tableaux et mise en conformité selon le chantier.</p></div>
+<div class="card reveal"><h3>Plomberie</h3><p>Salles de bain, cuisines, robinetterie et raccordements.</p></div>
+<div class="card reveal"><h3>Cuisines et bains</h3><p>Agencement, carrelage, faïence et finitions coordonnées.</p></div>
+</div></section>
+<section id="process"><p class="tag">Méthode</p><h2>Simple, clair, suivi</h2><div class="grid">
+<div class="card reveal"><h3>1. Visite et écoute</h3><p>Nous regardons le lieu, vos usages et vos priorités.</p></div>
+<div class="card reveal"><h3>2. Devis détaillé</h3><p>Chaque poste est écrit séparément, sans surprise cachée.</p></div>
+<div class="card reveal"><h3>3. Chantier propre</h3><p>Protection, ordre, avancement suivi et finitions vérifiées.</p></div>
+</div></section>
+<section id="contact"><div class="cta reveal"><h2>Prêt à transformer votre intérieur ?</h2><p>Envoyez la surface, l’adresse du chantier et quelques photos pour une première estimation.</p><a class="btn" href="mailto:arafou87@gmail.com?subject=Demande%20de%20devis%20FouRenov">Écrire à FouRenov</a></div></section>
+<footer>FouRenov — Rénovation intérieure à Paris et en Île-de-France.</footer>
+<script>const io=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting)e.target.classList.add('on')}),{threshold:.15});document.querySelectorAll('.reveal').forEach(el=>io.observe(el));</script>
+</body></html>
